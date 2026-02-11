@@ -1,0 +1,584 @@
+{
+  "student": "Woraphun",
+  "action": {
+    "subjects": [
+      {
+        "kr": "저는",
+        "rom": "JEO-NEUN",
+        "en": "I"
+      },
+      {
+        "kr": "우리는",
+        "rom": "U-RI-NEUN",
+        "en": "We"
+      }
+    ],
+    "times": [
+      {
+        "kr": "어제",
+        "rom": "EO-JE",
+        "en": "yesterday",
+        "tense": "past"
+      },
+      {
+        "kr": "오늘",
+        "rom": "O-NEUL",
+        "en": "today",
+        "tense": "present"
+      },
+      {
+        "kr": "내일",
+        "rom": "NAE-IL",
+        "en": "tomorrow",
+        "tense": "future"
+      },
+      {
+        "kr": "아침에",
+        "rom": "A-CHIM-E",
+        "en": "in the morning",
+        "tense": "past"
+      },
+      {
+        "kr": "저녁에",
+        "rom": "JEO-NYEOK-E",
+        "en": "in the evening",
+        "tense": "past"
+      },
+      {
+        "kr": "주말에",
+        "rom": "JU-MAL-E",
+        "en": "on the weekend",
+        "tense": "past"
+      }
+    ],
+    "places": [
+      {
+        "kr": "카페",
+        "rom": "KA-PE",
+        "en": "cafe",
+        "formE": {
+          "kr": "카페에",
+          "rom": "KA-PE-E"
+        },
+        "formEseo": {
+          "kr": "카페에서",
+          "rom": "KA-PE-E-SEO"
+        }
+      },
+      {
+        "kr": "집",
+        "rom": "JIP",
+        "en": "home",
+        "formE": {
+          "kr": "집에",
+          "rom": "JIB-E"
+        },
+        "formEseo": {
+          "kr": "집에서",
+          "rom": "JIB-E-SEO"
+        }
+      },
+      {
+        "kr": "회사",
+        "rom": "HOE-SA",
+        "en": "company",
+        "formE": {
+          "kr": "회사에",
+          "rom": "HOE-SA-E"
+        },
+        "formEseo": {
+          "kr": "회사에서",
+          "rom": "HOE-SA-E-SEO"
+        }
+      },
+      {
+        "kr": "공원",
+        "rom": "GONG-WON",
+        "en": "park",
+        "formE": {
+          "kr": "공원에",
+          "rom": "GONG-WON-E"
+        },
+        "formEseo": {
+          "kr": "공원에서",
+          "rom": "GONG-WON-E-SEO"
+        }
+      },
+      {
+        "kr": "헬스장",
+        "rom": "HEL-SEU-JANG",
+        "en": "gym",
+        "formE": {
+          "kr": "헬스장에",
+          "rom": "HEL-SEU-JANG-E"
+        },
+        "formEseo": {
+          "kr": "헬스장에서",
+          "rom": "HEL-SEU-JANG-E-SEO"
+        }
+      },
+      {
+        "kr": "학교",
+        "rom": "HAK-GYO",
+        "en": "school",
+        "formE": {
+          "kr": "학교에",
+          "rom": "HAK-GYO-E"
+        },
+        "formEseo": {
+          "kr": "학교에서",
+          "rom": "HAK-GYO-E-SEO"
+        }
+      }
+    ],
+    "objects": [
+      {
+        "kr": "커피",
+        "rom": "KEO-PI",
+        "en": "coffee",
+        "category": "drink"
+      },
+      {
+        "kr": "물",
+        "rom": "MUL",
+        "en": "water",
+        "category": "drink"
+      },
+      {
+        "kr": "주스",
+        "rom": "JU-SEU",
+        "en": "juice",
+        "category": "drink"
+      },
+      {
+        "kr": "밥",
+        "rom": "BAP",
+        "en": "rice/meal",
+        "category": "food"
+      },
+      {
+        "kr": "빵",
+        "rom": "PPANG",
+        "en": "bread",
+        "category": "food"
+      },
+      {
+        "kr": "피자",
+        "rom": "PI-JA",
+        "en": "pizza",
+        "category": "food"
+      },
+      {
+        "kr": "과일",
+        "rom": "GWA-IL",
+        "en": "fruit",
+        "category": "food"
+      },
+      {
+        "kr": "책",
+        "rom": "CHAEK",
+        "en": "book",
+        "category": "thing"
+      }
+    ],
+    "verbs": [
+      {
+        "id": "gada",
+        "en": "go",
+        "objectTypes": [],
+        "placeParticle": "e",
+        "past": "갔어요",
+        "pastRom": "GA-SSEO-YO",
+        "pastEn": "went",
+        "present": "가요",
+        "presentRom": "GA-YO",
+        "presentEn": "go",
+        "future": "갈 거예요",
+        "futureRom": "GAL GGEO-YE-YO",
+        "futureEn": "will go"
+      },
+      {
+        "id": "meokda",
+        "en": "eat",
+        "objectTypes": [
+          "food"
+        ],
+        "placeParticle": "eseo",
+        "past": "먹었어요",
+        "pastRom": "MEO-GEO-SSEO-YO",
+        "pastEn": "ate",
+        "present": "먹어요",
+        "presentRom": "MEO-GEO-YO",
+        "presentEn": "eat",
+        "future": "먹을 거예요",
+        "futureRom": "MEO-GEUL GGEO-YE-YO",
+        "futureEn": "will eat"
+      },
+      {
+        "id": "masida",
+        "en": "drink",
+        "objectTypes": [
+          "drink"
+        ],
+        "placeParticle": "eseo",
+        "past": "마셨어요",
+        "pastRom": "MA-SYEO-SSEO-YO",
+        "pastEn": "drank",
+        "present": "마셔요",
+        "presentRom": "MA-SYEO-YO",
+        "presentEn": "drink",
+        "future": "마실 거예요",
+        "futureRom": "MA-SIL GGEO-YE-YO",
+        "futureEn": "will drink"
+      },
+      {
+        "id": "boda",
+        "en": "watch/see",
+        "objectTypes": [
+          "thing"
+        ],
+        "placeParticle": "eseo",
+        "past": "봤어요",
+        "pastRom": "BWA-SSEO-YO",
+        "pastEn": "watched",
+        "present": "봐요",
+        "presentRom": "BWA-YO",
+        "presentEn": "watch",
+        "future": "볼 거예요",
+        "futureRom": "BOL GGEO-YE-YO",
+        "futureEn": "will watch"
+      },
+      {
+        "id": "sanchaekada",
+        "en": "take a walk",
+        "objectTypes": [],
+        "placeParticle": "eseo",
+        "past": "산책했어요",
+        "pastRom": "SAN-CHAEK-HAE-SSEO-YO",
+        "pastEn": "took a walk",
+        "present": "산책해요",
+        "presentRom": "SAN-CHAEK-HAE-YO",
+        "presentEn": "take a walk",
+        "future": "산책할 거예요",
+        "futureRom": "SAN-CHAEK-HAL GGEO-YE-YO",
+        "futureEn": "will take a walk"
+      },
+      {
+        "id": "undonghada",
+        "en": "exercise",
+        "objectTypes": [],
+        "placeParticle": "eseo",
+        "past": "운동했어요",
+        "pastRom": "UN-DONG-HAE-SSEO-YO",
+        "pastEn": "exercised",
+        "present": "운동해요",
+        "presentRom": "UN-DONG-HAE-YO",
+        "presentEn": "exercise",
+        "future": "운동할 거예요",
+        "futureRom": "UN-DONG-HAL GGEO-YE-YO",
+        "futureEn": "will exercise"
+      },
+      {
+        "id": "swida",
+        "en": "rest",
+        "objectTypes": [],
+        "placeParticle": "eseo",
+        "past": "쉬었어요",
+        "pastRom": "SWI-EO-SSEO-YO",
+        "pastEn": "rested",
+        "present": "쉬어요",
+        "presentRom": "SWI-EO-YO",
+        "presentEn": "rest",
+        "future": "쉴 거예요",
+        "futureRom": "SWIL GGEO-YE-YO",
+        "futureEn": "will rest"
+      },
+      {
+        "id": "ssitda",
+        "en": "wash",
+        "objectTypes": [],
+        "placeParticle": "eseo",
+        "past": "씻었어요",
+        "pastRom": "SSI-SEO-SSEO-YO",
+        "pastEn": "washed",
+        "present": "씻어요",
+        "presentRom": "SSI-SEO-YO",
+        "presentEn": "wash",
+        "future": "씻을 거예요",
+        "futureRom": "SSI-SEUL GGEO-YE-YO",
+        "futureEn": "will wash"
+      }
+    ]
+  },
+  "describe": {
+    "subjects": [
+      {
+        "kr": "커피",
+        "rom": "KEO-PI",
+        "en": "Coffee",
+        "category": "drink"
+      },
+      {
+        "kr": "주스",
+        "rom": "JU-SEU",
+        "en": "Juice",
+        "category": "drink"
+      },
+      {
+        "kr": "밥",
+        "rom": "BAP",
+        "en": "Rice/Meal",
+        "category": "food"
+      },
+      {
+        "kr": "피자",
+        "rom": "PI-JA",
+        "en": "Pizza",
+        "category": "food"
+      },
+      {
+        "kr": "과일",
+        "rom": "GWA-IL",
+        "en": "Fruit",
+        "category": "food"
+      },
+      {
+        "kr": "빵",
+        "rom": "PPANG",
+        "en": "Bread",
+        "category": "food"
+      },
+      {
+        "kr": "날씨",
+        "rom": "NAL-SSI",
+        "en": "Weather",
+        "category": "weather"
+      },
+      {
+        "kr": "한국어",
+        "rom": "HAN-GUG-EO",
+        "en": "Korean",
+        "category": "activity"
+      },
+      {
+        "kr": "운동",
+        "rom": "UN-DONG",
+        "en": "Exercise",
+        "category": "activity"
+      }
+    ],
+    "adjectives": [
+      {
+        "id": "delicious",
+        "kr": "맛있어요",
+        "rom": "MA-SHI-SSEO-YO",
+        "en": "delicious",
+        "compatibleSubjects": [
+          "food",
+          "drink"
+        ]
+      },
+      {
+        "id": "sweet",
+        "kr": "달아요",
+        "rom": "DA-RA-YO",
+        "en": "sweet",
+        "compatibleSubjects": [
+          "food",
+          "drink"
+        ]
+      },
+      {
+        "id": "spicy",
+        "kr": "매워요",
+        "rom": "MAE-WO-YO",
+        "en": "spicy",
+        "compatibleSubjects": [
+          "food"
+        ]
+      },
+      {
+        "id": "hot_obj",
+        "kr": "뜨거워요",
+        "rom": "TTEU-GEO-WO-YO",
+        "en": "hot",
+        "compatibleSubjects": [
+          "food",
+          "drink"
+        ]
+      },
+      {
+        "id": "cold_obj",
+        "kr": "차가워요",
+        "rom": "CHA-GA-WO-YO",
+        "en": "cold",
+        "compatibleSubjects": [
+          "food",
+          "drink"
+        ]
+      },
+      {
+        "id": "cold_weather",
+        "kr": "추워요",
+        "rom": "CHU-WO-YO",
+        "en": "cold",
+        "compatibleSubjects": [
+          "weather"
+        ]
+      },
+      {
+        "id": "hot_weather",
+        "kr": "더워요",
+        "rom": "DEO-WO-YO",
+        "en": "hot",
+        "compatibleSubjects": [
+          "weather"
+        ]
+      },
+      {
+        "id": "fun",
+        "kr": "재밌어요",
+        "rom": "JAE-MI-SSEO-YO",
+        "en": "fun",
+        "compatibleSubjects": [
+          "activity"
+        ]
+      },
+      {
+        "id": "tiring",
+        "kr": "피곤해요",
+        "rom": "PI-GON-HAE-YO",
+        "en": "tiring",
+        "compatibleSubjects": [
+          "activity"
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "kr": "너무",
+        "rom": "NEO-MU",
+        "en": "too/very"
+      },
+      {
+        "kr": "정말",
+        "rom": "JEONG-MAL",
+        "en": "really"
+      },
+      {
+        "kr": "조금",
+        "rom": "JO-GEUM",
+        "en": "a little"
+      },
+      {
+        "kr": "아주",
+        "rom": "A-JU",
+        "en": "very"
+      }
+    ]
+  },
+  "flashcards": {
+    "categories": [
+      {
+        "name": "Greetings",
+        "cards": [
+          {
+            "kr": "안녕하세요",
+            "rom": "AN-NYEONG-HA-SE-YO",
+            "en": "Hello"
+          },
+          {
+            "kr": "감사합니다",
+            "rom": "GAM-SA-HAM-NI-DA",
+            "en": "Thank you"
+          },
+          {
+            "kr": "죄송합니다",
+            "rom": "JOE-SONG-HAM-NI-DA",
+            "en": "Sorry"
+          },
+          {
+            "kr": "괜찮아요",
+            "rom": "GWAEN-CHA-NA-YO",
+            "en": "It's okay"
+          },
+          {
+            "kr": "수고하세요",
+            "rom": "SU-GO-HA-SE-YO",
+            "en": "Thank you for your hard work"
+          }
+        ]
+      },
+      {
+        "name": "Daily Routine",
+        "cards": [
+          {
+            "kr": "일어나요",
+            "rom": "IR-EO-NA-YO",
+            "en": "wake up"
+          },
+          {
+            "kr": "준비해요",
+            "rom": "JUN-BI-HAE-YO",
+            "en": "prepare/get ready"
+          },
+          {
+            "kr": "청소해요",
+            "rom": "CHEONG-SO-HAE-YO",
+            "en": "clean"
+          },
+          {
+            "kr": "빨래해요",
+            "rom": "PPAL-LAE-HAE-YO",
+            "en": "do laundry"
+          },
+          {
+            "kr": "먼저",
+            "rom": "MEON-JEO",
+            "en": "first"
+          },
+          {
+            "kr": "그리고",
+            "rom": "GEU-RI-GO",
+            "en": "and then"
+          }
+        ]
+      },
+      {
+        "name": "Nature & Weather",
+        "cards": [
+          {
+            "kr": "바람",
+            "rom": "BA-RAM",
+            "en": "wind"
+          },
+          {
+            "kr": "공원",
+            "rom": "GONG-WON",
+            "en": "park"
+          },
+          {
+            "kr": "재킷",
+            "rom": "JAE-KIT",
+            "en": "jacket"
+          },
+          {
+            "kr": "어떤",
+            "rom": "EO-TTEON",
+            "en": "which/some"
+          },
+          {
+            "kr": "사람들",
+            "rom": "SA-RAM-DEUL",
+            "en": "people"
+          },
+          {
+            "kr": "거실",
+            "rom": "GEO-SIL",
+            "en": "living room"
+          }
+        ]
+      }
+    ]
+  }
+}
